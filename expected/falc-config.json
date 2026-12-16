@@ -1,0 +1,10 @@
+{
+  "id": "ethfalcon-normalize512-evm",
+  "metric": "exec_gas",
+  "direction": "minimize",
+  "baseline_value": 301812,
+  "min_step_delta": 3000,
+  "hard_bound": 4000,
+  "checker": "evm-equivalence-v1",
+  "reference_hash": "99c5dfc041b2722d803f5b09a537da8b41e31314556b12ce9bc8b03cded1593c"
+}

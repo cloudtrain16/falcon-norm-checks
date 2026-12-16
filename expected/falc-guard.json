@@ -1,0 +1,9 @@
+{
+  "name": "falc",
+  "rc": -15,
+  "reason": "local RSS guard",
+  "elapsed_s": 97.043,
+  "peak_sampled_kib": 2144672,
+  "limit_kib": 2097152,
+  "timeout_s": 240
+}

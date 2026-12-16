@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "model_subset": 138,
+    "three_way": 6453,
+    "reverted": 1443,
+    "accepted": 2095,
+    "false": 2915
+  },
+  "categories": {
+    "short": 16,
+    "selector": 32,
+    "value": 1,
+    "trailing": 7,
+    "first-invalid-each-lane": 1536,
+    "center-half-each-lane": 1536,
+    "near-zero-each-lane": 1536,
+    "range-edges": 297,
+    "revert-precedes-false": 33,
+    "dense": 11,
+    "boundary-33": 64,
+    "boundary-2": 64,
+    "boundary-1": 64,
+    "boundary0": 64,
+    "boundary1": 64,
+    "boundary2": 64,
+    "boundary33": 64,
+    "random-carry-boundary": 1000
+  },
+  "seed": 97155650,
+  "bytecode_sha256": "4bfd261f5e208e602521347ead56ad1fb79e8efbde5a81dee11c28814eb36d23",
+  "vectors_sha256": "2194936d98ff49b1d73384c9aadb53960241cfdcfb2bfd41cb0e75dbded1a003",
+  "anvil": "anvil Version: 1.7.1",
+  "reference": "99c5dfc041b2722d803f5b09a537da8b41e31314556b12ce9bc8b03cded1593c",
+  "squares": {
+    "34034725": [
+      5833,
+      104,
+      4,
+      2
+    ],
+    "34034726": [
+      5833,
+      102,
+      17,
+      12
+    ],
+    "34034727": [
+      5833,
+      103,
+      15,
+      2
+    ]
+  }
+}

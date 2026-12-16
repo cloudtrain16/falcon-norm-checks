@@ -1,0 +1,25 @@
+{
+  "target": "ethfalcon-normalize512-evm",
+  "revm_tool": "anvil Version: 1.7.1",
+  "bytecode_bytes": 569,
+  "sha256": "4bfd261f5e208e602521347ead56ad1fb79e8efbde5a81dee11c28814eb36d23",
+  "source": {
+    "solc": "0.8.37+commit.f401782d",
+    "language": "Yul",
+    "source_sha256": "74b5c73cfffceab39f3b044f1c792a1fb12aff9361b59e3df6434b1c873b0f3a",
+    "cli": [
+      "solc",
+      "--strict-assembly",
+      "--evm-version",
+      "prague",
+      "--bin"
+    ],
+    "spdx": "MIT"
+  },
+  "reference_gas": 301812,
+  "candidate_gas": 19149,
+  "valid": 10,
+  "behavior": 10,
+  "runs": 2,
+  "scope": "local concrete revm and model only"
+}
